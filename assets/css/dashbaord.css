@@ -1,0 +1,3 @@
+.layout-wrapper:not(.layout-horizontal) .bg-menu-theme .menu-inner > .menu-item.active:before {
+  display: none;
+}/*# sourceMappingURL=dashbaord.css.map */

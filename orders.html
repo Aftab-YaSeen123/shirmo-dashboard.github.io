@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+
+<html lang="en" class="light-style layout-navbar-fixed layout-menu-fixed" dir="ltr" data-theme="theme-default" data-assets-path="assets/" data-template="vertical-menu-template-no-customizer">
+   <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" />
+
+      <title>Orders | Shirmo</title>
+
+      <meta name="description" content="" />
+
+      <!-- Favicon -->
+      <link rel="icon" type="image/x-icon" href="assets/img/custom/favicon.svg" />
+
+      <!-- Fonts -->
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet" />
+      <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+      <!-- Icons -->
+      <link rel="stylesheet" href="assets/vendor/fonts/boxicons.css" />
+      <link rel="stylesheet" href="assets/vendor/fonts/fontawesome.css" />
+      <link rel="stylesheet" href="assets/vendor/fonts/flag-icons.css" />
+
+      <!-- Core CSS -->
+      <link rel="stylesheet" href="assets/vendor/css/rtl/core.css" />
+      <link rel="stylesheet" href="assets/vendor/css/rtl/theme-default.css" />
+      <link rel="stylesheet" href="assets/css/demo.css" />
+
+      <!-- Vendors CSS -->
+      <link rel="stylesheet" href="assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+      <link rel="stylesheet" href="assets/vendor/libs/typeahead-js/typeahead.css" />
+      <link rel="stylesheet" href="assets/vendor/libs/apex-charts/apex-charts.css" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+      <!-- Page CSS -->
+
+      <!-- Helpers -->
+      <script src="assets/vendor/js/helpers.js"></script>
+
+      <!--! Template customizer & Theme config files MUST be included after core stylesheets and helpers.js in the <head> section -->
+      <!--? Config:  Mandatory theme config file contain global vars & default theme options, Set your preferred theme option in this file.  -->
+      <script src="assets/js/config.js"></script>
+   </head>
+
+   <body>
+      <main class="dashboard">
+         <!-- Layout wrapper -->
+         <div class="layout-wrapper layout-content-navbar">
+            <div class="layout-container">
+               <!-- Menu -->
+
+               <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
+                  <div class="app-brand demo mb-4">
+                     <a href="index.html" class="app-brand-link">
+                        <span class="app-brand-logo demo img">
+                           <img src="assets/img/custom/logo.svg" alt="logo" />
+                        </span>
+                     </a>
+                  </div>
+
+                  <div class="menu-inner-shadow"></div>
+
+                  <ul class="menu-inner py-1 gap-2">
+                     <!-- Dashboards -->
+                     <li class="menu-item">
+                        <a href="index.html" class="menu-link">
+                           <i class="bx bx-grid-alt bx-sm"></i>
+                           <div data-i18n="Dashboards">Dashboards</div>
+                        </a>
+                     </li>
+
+                     <!-- shop  -->
+                     <li class="menu-item">
+                        <a href="shops.html" class="menu-link">
+                           <i class="menu-icon tf-icons bx bx-box"></i>
+                           <div data-i18n="Shops">Shops</div>
+                        </a>
+                     </li>
+
+                     <!-- chat  -->
+                     <li class="menu-item">
+                        <a href="owners.html" class="menu-link">
+                           <i class="menu-icon tf-icons bx bx-user"></i>
+                           <div data-i18n="Owners">Owners</div>
+                        </a>
+                     </li>
+
+                     <!-- Customers -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="fa-solid fa-people-arrows"></i>
+                           <div data-i18n="Customers">Customers</div>
+                        </a>
+                     </li>
+                     <!-- Sponsors -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="menu-icon tf-icons bx bx-user"></i>
+                           <div data-i18n="Sponsors">Sponsors</div>
+                        </a>
+                     </li>
+
+                     <!-- Orders -->
+                     <li class="menu-item active">
+                        <a href="orders.html" class="menu-link">
+                           <i class="fa-solid fa-truck-fast"></i>
+                           <div data-i18n="Orders">Orders</div>
+                        </a>
+                     </li>
+
+                     <!-- Transactions -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="fa-regular fa-square-minus"></i>
+                           <div data-i18n="Transactions">Transactions</div>
+                        </a>
+                     </li>
+
+                     <!-- Reports -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="menu-icon tf-icons bx bx-file"></i>
+                           <div data-i18n="Reports">Reports</div>
+                        </a>
+                     </li>
+
+                     <!-- Artwork -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="fa-regular fa-pen-to-square"></i>
+                           <div data-i18n="Artwork">Artwork</div>
+                        </a>
+                     </li>
+
+                     <!-- Products -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="menu-icon tf-icons bx bx-carousel"></i>
+                           <div data-i18n="Products">Products</div>
+                        </a>
+                     </li>
+
+                     <!-- Inventory -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="fa-regular fa-clipboard"></i>
+                           <div data-i18n="Inventory">Inventory</div>
+                        </a>
+                     </li>
+
+                     <!-- News & Events -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="menu-icon tf-icons bx bx-copy"></i>
+                           <div data-i18n="NewsEvents">News & Events</div>
+                        </a>
+                     </li>
+
+                     <!-- CMS -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="bx bx-cog fs-4"></i>
+                           <div data-i18n="CMS">CMS</div>
+                        </a>
+                     </li>
+
+                     <!-- Marketing -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="menu-icon tf-icons bx bx-chart"></i>
+                           <div data-i18n="Marketing">Marketing</div>
+                        </a>
+                     </li>
+
+                     <!-- Websites -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="fa-solid fa-globe"></i>
+                           <div data-i18n="Websites">Websites</div>
+                        </a>
+                     </li>
+
+                     <!-- Development -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="fa-solid fa-laptop-code"></i>
+                           <div data-i18n="Development">Development</div>
+                        </a>
+                     </li>
+
+                     <!-- Configuration -->
+                     <li class="menu-item">
+                        <a href="#" class="menu-link">
+                           <i class="fa-solid fa-code-commit"></i>
+                           <div data-i18n="Configuration">Configuration</div>
+                        </a>
+                     </li>
+                  </ul>
+
+                  <div class="log-out-card small-bg-prim">
+                     <div class="icon">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                     </div>
+                     <button class="logout-btn site-btn radious-32">Logout</button>
+                  </div>
+               </aside>
+
+               <!-- Layout container -->
+               <div class="layout-page">
+                  <!-- Navbar -->
+
+                  <nav class="layout-navbar nav-comp container-xxl navbar navbar-expand-xl navbar-detached align-items-center bg-navbar-theme" id="layout-navbar">
+                     <div class="layout-menu-toggle navbar-nav align-items-xl-center me-3 me-xl-0 d-xl-none">
+                        <a class="nav-item nav-link px-0 me-xl-4" href="javascript:void(0)">
+                           <i class="bx bx-menu bx-sm"></i>
+                        </a>
+                     </div>
+
+                     <div class="navbar-nav-right d-flex align-items-center" id="navbar-collapse">
+                        <div class="title title-h1">
+                           <h1>Good Evening</h1>
+                        </div>
+                        <ul class="navbar-nav flex-row align-items-center ms-auto cust-nav-width">
+                           <!-- Search -->
+                           <div class="input-group input-group-merge search-comp d-lg-flex d-none">
+                              <input type="text" class="form-control" placeholder="Search here" id="search-comp" aria-label="Search here" aria-describedby="basic-addon-search31" />
+                              <label class="input-group-text" id="basic-addon-search31" for="search-comp"><i class="bx bx-search"></i></label>
+                           </div>
+
+                           <a class="nav-item nav-link search-toggler px-0 d-lg-none d-block" href="javascript:void(0);">
+                              <i class="bx bx-search bx-sm"></i>
+                           </a>
+                           <!-- / Search -->
+
+                           <!-- Style Switcher -->
+                           <li class="nav-item me-2 me-xl-0">
+                              <a class="nav-link style-switcher-toggle hide-arrow" href="javascript:void(0);">
+                                 <i class="bx bx-sm"></i>
+                              </a>
+                           </li>
+                           <!--/ Style Switcher -->
+
+                           <!-- Notification -->
+                           <li class="nav-item dropdown-notifications navbar-dropdown dropdown mx-2">
+                              <a class="nav-link dropdown-toggle hide-arrow rounder-border" href="javascript:void(0);" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+                                 <i class="bx bx-bell bx-sm"></i>
+                              </a>
+                              <ul class="dropdown-menu dropdown-menu-end py-0">
+                                 <li class="dropdown-menu-header border-bottom">
+                                    <div class="dropdown-header d-flex align-items-center py-3">
+                                       <h5 class="text-body mb-0 me-auto">Notification</h5>
+                                       <a href="javascript:void(0)" class="dropdown-notifications-all text-body" data-bs-toggle="tooltip" data-bs-placement="top" title="Mark all as read"><i class="bx fs-4 bx-envelope-open"></i></a>
+                                    </div>
+                                 </li>
+                                 <li class="dropdown-notifications-list scrollable-container">
+                                    <ul class="list-group list-group-flush">
+                                       <li class="list-group-item list-group-item-action dropdown-notifications-item">
+                                          <div class="d-flex">
+                                             <div class="flex-shrink-0 me-3">
+                                                <div class="avatar">
+                                                   <img src="assets/img/avatars/1.png" alt class="w-px-40 h-auto rounded-circle" />
+                                                </div>
+                                             </div>
+                                             <div class="flex-grow-1">
+                                                <h6 class="mb-1">Congratulation Lettie 🎉</h6>
+                                                <p class="mb-0">Won the monthly best seller gold badge</p>
+                                                <small class="text-muted">1h ago</small>
+                                             </div>
+                                             <div class="flex-shrink-0 dropdown-notifications-actions">
+                                                <a href="javascript:void(0)" class="dropdown-notifications-read"><span class="badge badge-dot"></span></a>
+                                                <a href="javascript:void(0)" class="dropdown-notifications-archive"><span class="bx bx-x"></span></a>
+                                             </div>
+                                          </div>
+                                       </li>
+                                       <li class="list-group-item list-group-item-action dropdown-notifications-item">
+                                          <div class="d-flex">
+                                             <div class="flex-shrink-0 me-3">
+                                                <div class="avatar">
+                                                   <span class="avatar-initial rounded-circle bg-label-danger">CF</span>
+                                                </div>
+                                             </div>
+                                             <div class="flex-grow-1">
+                                                <h6 class="mb-1">Charles Franklin</h6>
+                                                <p class="mb-0">Accepted your connection</p>
+                                                <small class="text-muted">12hr ago</small>
+                                             </div>
+                                             <div class="flex-shrink-0 dropdown-notifications-actions">
+                                                <a href="javascript:void(0)" class="dropdown-notifications-read"><span class="badge badge-dot"></span></a>
+                                                <a href="javascript:void(0)" class="dropdown-notifications-archive"><span class="bx bx-x"></span></a>
+                                             </div>
+                                          </div>
+                                       </li>
+                                       <li class="list-group-item list-group-item-action dropdown-notifications-item marked-as-read">
+                                          <div class="d-flex">
+                                             <div class="flex-shrink-0 me-3">
+                                                <div class="avatar">
+                                                   <img src="assets/img/avatars/2.png" alt class="w-px-40 h-auto rounded-circle" />
+                                                </div>
+                                             </div>
+                                             <div class="flex-grow-1">
+                                                <h6 class="mb-1">New Message ✉️</h6>
+                                                <p class="mb-0">You have new message from Natalie</p>
+                                                <small class="text-muted">1h ago</small>
+                                             </div>
+                                             <div class="flex-shrink-0 dropdown-notifications-actions">
+                                                <a href="javascript:void(0)" class="dropdown-notifications-read"><span class="badge badge-dot"></span></a>
+                                                <a href="javascript:void(0)" class="dropdown-notifications-archive"><span class="bx bx-x"></span></a>
+                                             </div>
+                                          </div>
+                                       </li>
+                                       <li class="list-group-item list-group-item-action dropdown-notifications-item">
+                                          <div class="d-flex">
+                                             <div class="flex-shrink-0 me-3">
+                                                <div class="avatar">
+                                                   <span class="avatar-initial rounded-circle bg-label-success"><i class="bx bx-cart"></i></span>
+                                                </div>
+                                             </div>
+                                             <div class="flex-grow-1">
+                                                <h6 class="mb-1">Whoo! You have new order 🛒</h6>
+                                                <p class="mb-0">ACME Inc. made new order $1,154</p>
+                                                <small class="text-muted">1 day ago</small>
+                                             </div>
+                                             <div class="flex-shrink-0 dropdown-notifications-actions">
+                                                <a href="javascript:void(0)" class="dropdown-notifications-read"><span class="badge badge-dot"></span></a>
+                                                <a href="javascript:void(0)" class="dropdown-notifications-archive"><span class="bx bx-x"></span></a>
+                                             </div>
+                                          </div>
+                                       </li>
+                                       <li class="list-group-item list-group-item-action dropdown-notifications-item marked-as-read">
+                                          <div class="d-flex">
+                                             <div class="flex-shrink-0 me-3">
+                                                <div class="avatar">
+                                                   <img src="assets/img/avatars/9.png" alt class="w-px-40 h-auto rounded-circle" />
+                                                </div>
+                                             </div>
+                                             <div class="flex-grow-1">
+                                                <h6 class="mb-1">Application has been approved 🚀</h6>
+                                                <p class="mb-0">Your ABC project application has been approved.</p>
+                                                <small class="text-muted">2 days ago</small>
+                                             </div>
+                                             <div class="flex-shrink-0 dropdown-notifications-actions">
+                                                <a href="javascript:void(0)" class="dropdown-notifications-read"><span class="badge badge-dot"></span></a>
+                                                <a href="javascript:void(0)" class="dropdown-notifications-archive"><span class="bx bx-x"></span></a>
+                                             </div>
+                                          </div>
+                                       </li>
+                                       <li class="list-group-item list-group-item-action dropdown-notifications-item marked-as-read">
+                                          <div class="d-flex">
+                                             <div class="flex-shrink-0 me-3">
+                                                <div class="avatar">
+                                                   <span class="avatar-initial rounded-circle bg-label-success"><i class="bx bx-pie-chart-alt"></i></span>
+                                                </div>
+                                             </div>
+                                             <div class="flex-grow-1">
+                                                <h6 class="mb-1">Monthly report is generated</h6>
+                                                <p class="mb-0">July monthly financial report is generated</p>
+                                                <small class="text-muted">3 days ago</small>
+                                             </div>
+                                             <div class="flex-shrink-0 dropdown-notifications-actions">
+                                                <a href="javascript:void(0)" class="dropdown-notifications-read"><span class="badge badge-dot"></span></a>
+                                                <a href="javascript:void(0)" class="dropdown-notifications-archive"><span class="bx bx-x"></span></a>
+                                             </div>
+                                          </div>
+                                       </li>
+                                       <li class="list-group-item list-group-item-action dropdown-notifications-item marked-as-read">
+                                          <div class="d-flex">
+                                             <div class="flex-shrink-0 me-3">
+                                                <div class="avatar">
+                                                   <img src="assets/img/avatars/5.png" alt class="w-px-40 h-auto rounded-circle" />
+                                                </div>
+                                             </div>
+                                             <div class="flex-grow-1">
+                                                <h6 class="mb-1">Send connection request</h6>
+                                                <p class="mb-0">Peter sent you connection request</p>
+                                                <small class="text-muted">4 days ago</small>
+                                             </div>
+                                             <div class="flex-shrink-0 dropdown-notifications-actions">
+                                                <a href="javascript:void(0)" class="dropdown-notifications-read"><span class="badge badge-dot"></span></a>
+                                                <a href="javascript:void(0)" class="dropdown-notifications-archive"><span class="bx bx-x"></span></a>
+                                             </div>
+                                          </div>
+                                       </li>
+                                       <li class="list-group-item list-group-item-action dropdown-notifications-item">
+                                          <div class="d-flex">
+                                             <div class="flex-shrink-0 me-3">
+                                                <div class="avatar">
+                                                   <img src="assets/img/avatars/6.png" alt class="w-px-40 h-auto rounded-circle" />
+                                                </div>
+                                             </div>
+                                             <div class="flex-grow-1">
+                                                <h6 class="mb-1">New message from Jane</h6>
+                                                <p class="mb-0">Your have new message from Jane</p>
+                                                <small class="text-muted">5 days ago</small>
+                                             </div>
+                                             <div class="flex-shrink-0 dropdown-notifications-actions">
+                                                <a href="javascript:void(0)" class="dropdown-notifications-read"><span class="badge badge-dot"></span></a>
+                                                <a href="javascript:void(0)" class="dropdown-notifications-archive"><span class="bx bx-x"></span></a>
+                                             </div>
+                                          </div>
+                                       </li>
+                                       <li class="list-group-item list-group-item-action dropdown-notifications-item marked-as-read">
+                                          <div class="d-flex">
+                                             <div class="flex-shrink-0 me-3">
+                                                <div class="avatar">
+                                                   <span class="avatar-initial rounded-circle bg-label-warning"><i class="bx bx-error"></i></span>
+                                                </div>
+                                             </div>
+                                             <div class="flex-grow-1">
+                                                <h6 class="mb-1">CPU is running high</h6>
+                                                <p class="mb-0">CPU Utilization Percent is currently at 88.63%,</p>
+                                                <small class="text-muted">5 days ago</small>
+                                             </div>
+                                             <div class="flex-shrink-0 dropdown-notifications-actions">
+                                                <a href="javascript:void(0)" class="dropdown-notifications-read"><span class="badge badge-dot"></span></a>
+                                                <a href="javascript:void(0)" class="dropdown-notifications-archive"><span class="bx bx-x"></span></a>
+                                             </div>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </li>
+                                 <li class="dropdown-menu-footer border-top">
+                                    <a href="javascript:void(0);" class="dropdown-item d-flex justify-content-center p-3"> View all notifications </a>
+                                 </li>
+                              </ul>
+                           </li>
+                           <!--/ Notification -->
+
+                           <!-- Quick links  -->
+                           <li class="nav-item dropdown-shortcuts navbar-dropdown dropdown me-2">
+                              <a class="nav-link dropdown-toggle hide-arrow rounder-border" href="javascript:void(0);" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+                                 <i class="bx bx-cog bx-sm"></i>
+                              </a>
+                              <div class="dropdown-menu dropdown-menu-end py-0">
+                                 <div class="dropdown-menu-header border-bottom">
+                                    <div class="dropdown-header d-flex align-items-center py-3">
+                                       <h5 class="text-body mb-0 me-auto">Shortcuts</h5>
+                                       <a href="javascript:void(0)" class="dropdown-shortcuts-add text-body" data-bs-toggle="tooltip" data-bs-placement="top" title="Add shortcuts"><i class="bx bx-sm bx-plus-circle"></i></a>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-shortcuts-list scrollable-container">
+                                    <div class="row row-bordered overflow-visible g-0">
+                                       <div class="dropdown-shortcuts-item col">
+                                          <span class="dropdown-shortcuts-icon bg-label-secondary rounded-circle mb-2">
+                                             <i class="bx bx-calendar fs-4"></i>
+                                          </span>
+                                          <a href="#" class="stretched-link">Calendar</a>
+                                          <small class="text-muted mb-0">Appointments</small>
+                                       </div>
+                                       <div class="dropdown-shortcuts-item col">
+                                          <span class="dropdown-shortcuts-icon bg-label-secondary rounded-circle mb-2">
+                                             <i class="bx bx-food-menu fs-4"></i>
+                                          </span>
+                                          <a href="#" class="stretched-link">Invoice App</a>
+                                          <small class="text-muted mb-0">Manage Accounts</small>
+                                       </div>
+                                    </div>
+                                    <div class="row row-bordered overflow-visible g-0">
+                                       <div class="dropdown-shortcuts-item col">
+                                          <span class="dropdown-shortcuts-icon bg-label-secondary rounded-circle mb-2">
+                                             <i class="bx bx-user fs-4"></i>
+                                          </span>
+                                          <a href="#" class="stretched-link">User App</a>
+                                          <small class="text-muted mb-0">Manage Users</small>
+                                       </div>
+                                       <div class="dropdown-shortcuts-item col">
+                                          <span class="dropdown-shortcuts-icon bg-label-secondary rounded-circle mb-2">
+                                             <i class="bx bx-check-shield fs-4"></i>
+                                          </span>
+                                          <a href="#" class="stretched-link">Role Management</a>
+                                          <small class="text-muted mb-0">Permission</small>
+                                       </div>
+                                    </div>
+                                    <div class="row row-bordered overflow-visible g-0">
+                                       <div class="dropdown-shortcuts-item col">
+                                          <span class="dropdown-shortcuts-icon bg-label-secondary rounded-circle mb-2">
+                                             <i class="bx bx-pie-chart-alt-2 fs-4"></i>
+                                          </span>
+                                          <a href="index.html" class="stretched-link">Dashboard</a>
+                                          <small class="text-muted mb-0">User Profile</small>
+                                       </div>
+                                       <div class="dropdown-shortcuts-item col">
+                                          <span class="dropdown-shortcuts-icon bg-label-secondary rounded-circle mb-2">
+                                             <i class="bx bx-cog fs-4"></i>
+                                          </span>
+                                          <a href="#" class="stretched-link">Setting</a>
+                                          <small class="text-muted mb-0">Account Settings</small>
+                                       </div>
+                                    </div>
+                                    <div class="row row-bordered overflow-visible g-0">
+                                       <div class="dropdown-shortcuts-item col">
+                                          <span class="dropdown-shortcuts-icon bg-label-secondary rounded-circle mb-2">
+                                             <i class="bx bx-help-circle fs-4"></i>
+                                          </span>
+                                          <a href="#" class="stretched-link">Help Center</a>
+                                          <small class="text-muted mb-0">FAQs & Articles</small>
+                                       </div>
+                                       <div class="dropdown-shortcuts-item col">
+                                          <span class="dropdown-shortcuts-icon bg-label-secondary rounded-circle mb-2">
+                                             <i class="bx bx-window-open fs-4"></i>
+                                          </span>
+                                          <a href="#" class="stretched-link">Modals</a>
+                                          <small class="text-muted mb-0">Useful Popups</small>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </li>
+                           <!-- /Quick links -->
+
+                           <!-- User -->
+                           <li class="nav-item navbar-dropdown dropdown-user dropdown">
+                              <a class="nav-link dropdown-toggle arrow-dropdown" href="javascript:void(0);" data-bs-toggle="dropdown">
+                                 <div class="d-flex align-items-center">
+                                    <div class="me-md-3">
+                                       <div class="avatar">
+                                          <img src="assets/img/custom/jhon-smith-user.png" alt />
+                                       </div>
+                                    </div>
+                                    <div class="flex-grow-1">
+                                       <span class="fw-semibold d-block">John Smith</span>
+                                       <small class="text-muted">Admin</small>
+                                    </div>
+                                 </div>
+                              </a>
+                              <ul class="dropdown-menu dropdown-menu-end">
+                                 <li>
+                                    <a class="dropdown-item" href="#">
+                                       <i class="bx bx-user me-2"></i>
+                                       <span class="align-middle">My Profile</span>
+                                    </a>
+                                 </li>
+                                 <li>
+                                    <a class="dropdown-item" href="#">
+                                       <i class="bx bx-cog me-2"></i>
+                                       <span class="align-middle">Settings</span>
+                                    </a>
+                                 </li>
+                                 <li>
+                                    <a class="dropdown-item" href="#">
+                                       <span class="d-flex align-items-center align-middle">
+                                          <i class="flex-shrink-0 bx bx-credit-card me-2"></i>
+                                          <span class="flex-grow-1 align-middle">Billing</span>
+                                          <span class="flex-shrink-0 badge badge-center rounded-pill bg-danger w-px-20 h-px-20">4</span>
+                                       </span>
+                                    </a>
+                                 </li>
+                                 <li>
+                                    <div class="dropdown-divider"></div>
+                                 </li>
+                                 <li>
+                                    <a class="dropdown-item" href="#">
+                                       <i class="bx bx-support me-2"></i>
+                                       <span class="align-middle">Help</span>
+                                    </a>
+                                 </li>
+                                 <li>
+                                    <a class="dropdown-item" href="#">
+                                       <i class="bx bx-help-circle me-2"></i>
+                                       <span class="align-middle">FAQ</span>
+                                    </a>
+                                 </li>
+                                 <li>
+                                    <a class="dropdown-item" href="#">
+                                       <i class="bx bx-dollar me-2"></i>
+                                       <span class="align-middle">Pricing</span>
+                                    </a>
+                                 </li>
+                                 <li>
+                                    <div class="dropdown-divider"></div>
+                                 </li>
+                                 <li>
+                                    <a class="dropdown-item" href="#" target="_blank">
+                                       <i class="bx bx-power-off me-2"></i>
+                                       <span class="align-middle">Log Out</span>
+                                    </a>
+                                 </li>
+                              </ul>
+                           </li>
+                           <!--/ User -->
+                        </ul>
+                     </div>
+
+                     <!-- Search Small Screens -->
+                     <div class="navbar-search-wrapper search-input-wrapper d-none">
+                        <input type="text" class="form-control search-input container-xxl border-0" placeholder="Search..." aria-label="Search..." />
+                        <i class="bx bx-x bx-sm search-toggler cursor-pointer"></i>
+                     </div>
+                  </nav>
+
+                  <!-- Content wrapper -->
+                  <div class="content-wrapper">
+                     <div class="container-xxl flex-grow-1 container-p-y">
+                        <div class="title title-h3 d-flex wrap-title align-items-center justify-content-between">
+                           <div class="graf-selects d-flex gap-3 interfont">
+                              <div class="basic-select">
+                                 <select class="form-select" id="filter-order" aria-label="Default select example">
+                                    <option value="option">Quote</option>
+                                    <option value="option1">Order 36</option>
+                                 </select>
+                              </div>
+                              <div class="basic-select">
+                                 <select class="form-select" aria-label="Default select example">
+                                    <option selected="">All</option>
+                                 </select>
+                              </div>
+                           </div>
+                           <a href="#" class="btn btn-primary style-2 text-white">Process Market Place Orders</a>
+                        </div>
+
+                        <!-- table main -->
+                        <div class="card mt-4 cust-table filter-table">
+                           <div class="table-responsive text-nowrap">
+                              <table class="table under-text">
+                                 <thead>
+                                    <tr class="text-nowrap">
+                                       <th>Orders</th>
+                                       <th>Title</th>
+                                       <th>Salesman Name</th>
+                                       <th>Qty</th>
+                                       <th>Amount</th>
+                                       <th>Date Order</th>
+                                       <th>Due Date</th>
+                                       <th>Status</th>
+                                       <th>Options</th>
+                                    </tr>
+                                 </thead>
+                                 <tbody>
+                                    <!-- tr  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">2500002</a></th>
+                                       <td>Shirmo Shirt</td>
+                                       <td>Erika Dankova</td>
+                                       <td>0</td>
+                                       <td>0.00</td>
+                                       <td>03-14-2025</td>
+                                       <td>03-26-2025</td>
+                                       <td>Created</td>
+                                       <td><a href="#">Change Date</a></td>
+                                    </tr>
+                                    <!-- tr  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1700148</a></th>
+                                       <td>Warriors Sweep</td>
+                                       <td>Erika Dankova</td>
+                                       <td>0</td>
+                                       <td>0.00</td>
+                                       <td>06-15-2017</td>
+                                       <td>06-25-2017</td>
+                                       <td>Created</td>
+                                       <td><a href="#">Change Date</a></td>
+                                    </tr>
+                                    <!-- tr  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1600925</a></th>
+                                       <td>Summer Kool</td>
+                                       <td>Erika Dankova</td>
+                                       <td>113</td>
+                                       <td>$1,170.28</td>
+                                       <td>11-01-2016</td>
+                                       <td>11-15-2016</td>
+                                       <td>Sent</td>
+                                       <td><a href="#">Change Date</a></td>
+                                    </tr>
+                                    <!-- tr  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1600805</a></th>
+                                       <td>Chief Projects</td>
+                                       <td>Erika Dankova</td>
+                                       <td>40</td>
+                                       <td>301.27</td>
+                                       <td>09-07-2016</td>
+                                       <td>09-21-2016</td>
+                                       <td>Sent</td>
+                                       <td><a href="#">Change Date</a></td>
+                                    </tr>
+                                    <!-- tr  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">2500002</a></th>
+                                       <td>Shirmo Shirt</td>
+                                       <td>Erika Dankova</td>
+                                       <td>0</td>
+                                       <td>0.00</td>
+                                       <td>03-14-2025</td>
+                                       <td>03-26-2025</td>
+                                       <td>Created</td>
+                                       <td><a href="#">Change Date</a></td>
+                                    </tr>
+                                    <!-- tr  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1700148</a></th>
+                                       <td>Warriors Sweep</td>
+                                       <td>Erika Dankova</td>
+                                       <td>0</td>
+                                       <td>0.00</td>
+                                       <td>06-15-2017</td>
+                                       <td>06-25-2017</td>
+                                       <td>Created</td>
+                                       <td><a href="#">Change Date</a></td>
+                                    </tr>
+                                    <!-- tr  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1600925</a></th>
+                                       <td>Summer Kool</td>
+                                       <td>Erika Dankova</td>
+                                       <td>113</td>
+                                       <td>$1,170.28</td>
+                                       <td>11-01-2016</td>
+                                       <td>11-15-2016</td>
+                                       <td>Sent</td>
+                                       <td><a href="#">Change Date</a></td>
+                                    </tr>
+                                    <!-- tr  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1600805</a></th>
+                                       <td>Chief Projects</td>
+                                       <td>Erika Dankova</td>
+                                       <td>40</td>
+                                       <td>301.27</td>
+                                       <td>09-07-2016</td>
+                                       <td>09-21-2016</td>
+                                       <td>Sent</td>
+                                       <td><a href="#">Change Date</a></td>
+                                    </tr>
+                                 </tbody>
+                              </table>
+                           </div>
+                        </div>
+
+                        <!-- table filer  -->
+                        <div class="card mt-4 cust-table filter-table-2">
+                           <div class="table-responsive text-nowrap">
+                              <table class="table under-text">
+                                 <thead>
+                                    <tr class="text-nowrap">
+                                       <th>Orders</th>
+                                       <th>Title</th>
+                                       <th>Salesman Name</th>
+                                       <th>Qty</th>
+                                       <th>Amount</th>
+                                       <th>Date Order</th>
+                                       <th>Due Date</th>
+                                       <th>Status</th>
+                                       <th>Options</th>
+                                    </tr>
+                                 </thead>
+                                 <tbody>
+                                    <!-- tr gray  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">2500001</a></th>
+                                       <td>Chris Weekend Trip</td>
+                                       <td>Sean FL001</td>
+                                       <td>25</td>
+                                       <td>347.16</td>
+                                       <td>03-14-2025</td>
+                                       <td>03-21-2025</td>
+                                       <td><span class="gray-span status-span">Pending</span></td>
+                                       <td>Waiting For Payment</td>
+                                    </tr>
+                                    <!-- tr l-blue  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1700142</a></th>
+                                       <td>Small Groups</td>
+                                       <td>Sean FL001</td>
+                                       <td>410</td>
+                                       <td>2,867.88</td>
+                                       <td>05-11-2017</td>
+                                       <td>05-26-2017</td>
+                                       <td><span class="l-blue-span status-span">Paid</span></td>
+                                       <td><a href="#">Send to Artwork</a></td>
+                                    </tr>
+                                    <!-- tr l-blue  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1700139</a></th>
+                                       <td>I Have Decided</td>
+                                       <td>Sean FL001</td>
+                                       <td>45</td>
+                                       <td>268.91</td>
+                                       <td>05-01-2017</td>
+                                       <td>05-11-2017</td>
+                                       <td><span class="l-blue-span status-span">Paid</span></td>
+                                       <td><a href="#">Send to Artwork</a></td>
+                                    </tr>
+                                    <!-- tr l-blue  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1700127</a></th>
+                                       <td>1700127</td>
+                                       <td>Sean FL001</td>
+                                       <td>25</td>
+                                       <td>177.04</td>
+                                       <td>04-13-2017</td>
+                                       <td>04-18-2017</td>
+                                       <td><span class="l-blue-span status-span">Paid</span></td>
+                                       <td><a href="#">Send to Artwork</a></td>
+                                    </tr>
+                                    <!-- tr l-blue  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1700143</a></th>
+                                       <td>Media</td>
+                                       <td>Sean FL001</td>
+                                       <td>24</td>
+                                       <td>166.31</td>
+                                       <td>05-11-2017</td>
+                                       <td>05-18-2017</td>
+                                       <td><span class="l-blue-span status-span">Paid</span></td>
+                                       <td><a href="#">Send to Artwork</a></td>
+                                    </tr>
+                                    <!-- tr green  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1700102</a></th>
+                                       <td>Rare Disease Awareness</td>
+                                       <td>Sean FL001</td>
+                                       <td>2</td>
+                                       <td>47.28</td>
+                                       <td>03-12-2017</td>
+                                       <td>03-22-2017</td>
+                                       <td><span class="green-span status-span">Done</span></td>
+                                       <td><a href="#">Send to Artwork</a></td>
+                                    </tr>
+                                    <!-- tr green  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1700093</a></th>
+                                       <td>Mermaids</td>
+                                       <td>Sean FL001</td>
+                                       <td>2</td>
+                                       <td>37.07</td>
+                                       <td>03-07-2017</td>
+                                       <td>03-17-2017</td>
+                                       <td><span class="green-span status-span">Done</span></td>
+                                       <td><a href="#">Send to Artwork</a></td>
+                                    </tr>
+                                    <!-- tr green  -->
+                                    <tr>
+                                       <th scope="row"><a href="#">1700082</a></th>
+                                       <td>Rare Disease Awareness</td>
+                                       <td>Sean FL001</td>
+                                       <td>8</td>
+                                       <td>173.26</td>
+                                       <td>03-02-2017</td>
+                                       <td>03-12-2017</td>
+                                       <td><span class="green-span status-span">Done</span></td>
+                                       <td><a href="#">Send to Artwork</a></td>
+                                    </tr>
+                                 </tbody>
+                              </table>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!--/ Content wrapper -->
+               </div>
+            </div>
+
+            <!-- Overlay -->
+            <div class="layout-overlay layout-menu-toggle"></div>
+
+            <!-- Drag Target Area To SlideIn Menu On Small Screens -->
+            <div class="drag-target"></div>
+         </div>
+      </main>
+      <!-- / Layout wrapper -->
+
+      <!-- Core JS -->
+      <!-- build:js assets/vendor/js/core.js -->
+      <script src="assets/vendor/libs/jquery/jquery.js"></script>
+      <script src="assets/vendor/libs/popper/popper.js"></script>
+      <script src="assets/vendor/js/bootstrap.js"></script>
+      <script src="assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+
+      <script src="assets/vendor/libs/hammer/hammer.js"></script>
+      <script src="assets/vendor/libs/i18n/i18n.js"></script>
+      <script src="assets/vendor/libs/typeahead-js/typeahead.js"></script>
+
+      <script src="assets/vendor/js/menu.js"></script>
+      <!-- endbuild -->
+
+      <!-- Vendors JS -->
+      <script src="assets/vendor/libs/apex-charts/apexcharts.js"></script>
+
+      <!-- Main JS -->
+      <script src="assets/js/main.js"></script>
+
+      <!-- Page JS -->
+      <script src="assets/js/dashboards-crm.js"></script>
+
+      <script>
+         $(document).ready(function () {
+            $('#filter-order').change(function () {
+               const selectedValue = $(this).val();
+
+               if (selectedValue === 'option1') {
+                  $('.filter-table').hide();
+                  $('.filter-table-2').show();
+               } else if (selectedValue === 'option') {
+                  $('.filter-table').show();
+                  $('.filter-table-2').hide();
+               }
+            });
+         });
+      </script>
+   </body>
+</html>
